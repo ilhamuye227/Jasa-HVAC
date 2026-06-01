@@ -18,11 +18,7 @@ Merk AC:
 ${brand}
 
 Alamat:
-${address}
-
-━━━━━━━━━━━━━━━━━━
-Terima kasih telah menghubungi layanan AC kami.
-━━━━━━━━━━━━━━━━━━`;
+${address}`;
 };
 
 export const createWhatsappUrl = (formData) => {

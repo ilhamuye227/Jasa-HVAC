@@ -135,10 +135,6 @@ Merk AC:
 
 Alamat:
 {alamat}
-
-━━━━━━━━━━━━━━━━━━
-Terima kasih telah menghubungi layanan AC kami.
-━━━━━━━━━━━━━━━━━━
 ```
 
 ## Mengubah Data Dropdown
