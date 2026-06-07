@@ -117,7 +117,7 @@ function ServiceForm() {
             Pemesanan Cepat
           </p>
           <h1 className="mt-4 text-4xl font-black leading-tight text-slate-950 dark:text-white sm:text-5xl">
-            Jadwalkan layanan AC dengan alur yang rapi.
+            Jadwalkan layanan Pemesanan Jasa Dengan Cepat melalui Web ini.
           </h1>
           <p className="mt-5 text-base leading-8 text-slate-600 dark:text-slate-300">
             Isi kebutuhan layanan, sistem akan membuat pesan WhatsApp profesional
